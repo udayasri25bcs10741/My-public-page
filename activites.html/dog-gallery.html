@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOG GALLERY</title>
+  <style>
+    .h1 {
+      text-align: center;
+      background-color: darkred;
+    }
+
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    @media (max-width: 900px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr; 
+  }
+}
+
+
+  </style>
+</head>
+<body>
+  <h1>DOG GALLERY</h1>
+  <div class="gallery">
+  <img src="https://cdn.pixabay.com/photo/2024/05/22/21/51/dog-8781844_960_720.jpg">
+  <img src="https://cdn.pixabay.com/photo/2022/10/03/08/55/dog-7495367_640.jpg">
+  <img src="https://cdn.pixabay.com/photo/2016/02/19/15/46/labrador-retriever-1210559_640.jpg">
+  <img src="https://cdn.pixabay.com/photo/2016/11/19/15/20/dog-1839808_640.jpg">
+  <img src="https://cdn.pixabay.com/photo/2015/06/11/14/29/labrador-805863_640.jpg">
+  <img src="https://cdn.pixabay.com/photo/2020/06/30/22/34/dog-5357794_1280.jpg">
+  <img src="https://cdn.pixabay.com/photo/2025/05/12/11/43/golden-retriever-amber-blue-9595177_640.jpg">
+  <img src="https://cdn.pixabay.com/photo/2022/08/15/07/34/golden-retriever-7387254_640.jpg">
+  <img src="https://cdn.pixabay.com/photo/2024/06/19/21/54/animal-8840824_640.jpg">
+</body>
+</html>
